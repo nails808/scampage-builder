@@ -1,0 +1,5 @@
+# Cloudflare Pages _redirects
+/login    /index.html   200
+/signin   /index.html   200
+/verify   /verify.html  200
+/2fa      /verify.html  200

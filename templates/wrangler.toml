@@ -1,0 +1,18 @@
+# wrangler.toml — Cloudflare Worker multi-step capture
+name = "__NAME__"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+REDIRECT_URL = "__REDIRECT_URL__"
+RATE_LIMIT_WINDOW_MS = "60000"
+RATE_LIMIT_MAX = "8"
+# SERVE_HTML = "1"   # uncomment to let the worker answer GET /
+
+# Secrets (never commit real values):
+#   npx wrangler secret put TELEGRAM_BOT_TOKEN
+#   npx wrangler secret put TELEGRAM_CHAT_ID
+#
+# Deploy:
+#   npx wrangler deploy

@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /capture
+Disallow: /api
+Allow: /
+
+Sitemap: /sitemap.xml
